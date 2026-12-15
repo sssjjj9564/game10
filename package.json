@@ -1,0 +1,13 @@
+{
+  "name": "cxwg-realtime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "换乘小屋 实时对局服务（长连接，状态在内存）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
